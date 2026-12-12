@@ -1,0 +1,14 @@
+question - Write an algorithm and draw a flowchart to find the greatest among three numbers (A, B, C).
+
+Hint: Use if, else if, and else.
+
+Try it yourself. I'll check your answer!
+
+---------------------------------------
+step 1 - start 
+step 2 - read a , b ,c 
+step 3 - if a>b and a > c , print("a is greator")
+step 4 - if b>a and b > c , print("B is greator")
+step 5 - id c > a and c > a , print("c is greator")
+step 6 - otherwise, print("equal")
+step 7 - stop 

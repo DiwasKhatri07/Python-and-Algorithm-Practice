@@ -1,0 +1,28 @@
+questions - Write an algorithm and flowchart to calculate an electricity bill based on units consumed.
+
+Use these rules:
+Units consumed	Rate
+First 20 units	Rs. 5 per unit
+Next 30 units (21–50)	Rs. 7 per unit
+Above 50 units	Rs. 10 per unit
+
+Example:
+- Input: U = 60
+- First 20 units = Rs. 100
+- Next 30 units = Rs. 210
+- Remaining 10 units = Rs. 100
+- Output: Total Bill = Rs. 410
+Your task:
+1. Write the algorithm step by step.
+2. Draw the flowchart.
+3. Use IF–ELSE conditions.
+
+----------------------------------------------------
+
+step 1 - start 
+step 2 - read u 
+step 3 - if u < 20 or u==20 and u * 5 , print("Here is Your Bill amount")
+step 4 - Else if u > 50 or u==30 and u * 7 , print("Here is your Bill AMOunt")
+step 5 - Else if u > 50 or u == 50 and u * 10 , print("Here is your bill amount")
+step 6 - otherwise , print("unit is not mesured")
+step 7 - stop 

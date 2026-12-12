@@ -1,0 +1,18 @@
+questions - 4. Next challenge – Level 3
+A little harder
+Write an algorithm and draw a flowchart to check whether a person is eligible to vote based on age.
+
+Rules:
+- Age 18 or above = Eligible.
+- Age below 18 = Not Eligible.
+Try to get your first 10/10! 🎯
+
+
+------------------------------------
+
+
+step 1 - start 
+step 2 - read age 
+step 3 - if age > 18 or age == 18 , print("eligible")
+step 4 - Else if age < 18 , print("not eligible")
+step 5 - stop

@@ -1,0 +1,18 @@
+question - Write an algorithm and draw a flowchart to calculate the area of a square.
+
+Formula:
+\[
+Area = Side \times Side
+\]
+Your task: Write the algorithm in 5–7 steps and draw the flowchart.
+
+I'll check your answer and give you marks out of 10.
+
+
+---------------------------------------
+
+step 1 - start 
+step 2 - read s 
+step 3 - a = s*s 
+step 4 - dsiplay a 
+stepp 5 - stop 

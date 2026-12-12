@@ -1,0 +1,19 @@
+questions - 3. Next challenge – Level 3
+Write an algorithm and draw a flowchart to calculate the percentage of five subjects.
+
+Assume each subject has a maximum mark of 100.
+
+Hint:
+- A, B, C, D, E = Marks of five subjects.
+- Total = A + B + C + D + E
+- Percentage = (Total / 500) × 100
+Try this one yourself. Let's see another 10/10! 🚀
+
+-------------------------------------------------------
+
+step 1 - start 
+step 2 - read a , b ,c , d , e 
+step 3 - total = a + b + c + d + e 
+step 4 - percentage = (total / 500) * 100 
+step 5 - display percentage
+step 6 - stop 

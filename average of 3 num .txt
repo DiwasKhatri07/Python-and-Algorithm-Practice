@@ -1,0 +1,21 @@
+question - Next challenge – Level 2
+Write an algorithm and draw a flowchart to calculate the average of three numbers.
+
+Hint:
+- A, B, C = Three numbers
+- AVG = Average
+Formula:
+\[
+AVG = \frac{A+B+C}{3}
+\]
+
+Let's see if you can get 10/10! 🎯
+
+--------------------------------------------
+
+
+step 1 - start 
+step 2 - read  a , b , C
+step 3 - avg = a + b + c / 3
+step 4 - display avg 
+step 5 - stop 

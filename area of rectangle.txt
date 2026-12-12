@@ -1,0 +1,19 @@
+question - Next question – Level 2
+Write an algorithm and draw a flowchart to calculate the area of a rectangle.
+
+Formula: Area = Length × Breadth
+
+Hint:
+- L = Length
+- B = Breadth
+- A = Area
+Try it yourself. I'll give you marks out of 10!
+
+
+------------------------------
+
+step 1 - start 
+step 2 - read l , b 
+step 3-  a = l*B
+step 4 - display a 
+step 5 - stop 

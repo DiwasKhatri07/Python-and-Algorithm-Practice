@@ -1,0 +1,22 @@
+questions - Write an algorithm and draw a flowchart to calculate the simple interest.
+
+Formula:
+\[
+SI = \frac{P \times T \times R}{100}
+\]
+
+Hints:
+- P = Principal
+- T = Time
+- R = Rate
+- SI = Simple Interest
+Try it yourself! Let's aim for another 10/10. 🎯
+
+
+-------------------------------------
+
+step 1 - start 
+step 2 - read p , t  , R
+step 3 - i = p*t*r / 100 
+step 4 - display i 
+step 5 - stop 

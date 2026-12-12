@@ -1,0 +1,18 @@
+question - 4. Next challenge – Level 2
+Write an algorithm and draw a flowchart to find the smallest among three numbers (A, B, C).
+
+Hint: Use if, else if, and else.
+
+Let's aim for 10/10! 🎯
+
+
+-----------------------------------
+
+step 1 - start
+step 2 - read a , b ,c 
+step 3 - if b < a  and c < a , print (" a is smallest")
+step 4 - else if a < b and c < b , print("b is smallest")
+step 5 - else if c < a and c < b , print("c is smallest")
+step 6 - otherwise ,print("equal")
+step 7 - stop 
+

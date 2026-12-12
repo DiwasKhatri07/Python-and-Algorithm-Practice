@@ -1,0 +1,20 @@
+questions - Write an algorithm and draw a flowchart to convert Celsius into Fahrenheit.
+
+Formula:
+\[
+F = \frac{9}{5}\times C + 32
+\]
+
+Hints:
+- C = Celsius
+- F = Fahrenheit
+Try writing it in 5–7 steps. Let's see if you can get another 10/10! 🚀
+
+
+---------------------------------------------
+
+step 1 - start 
+step 2 - reead C
+step 3 - f = 9/5 * C + 32
+step 4 - dsiplay f 
+step 5 - stop 
