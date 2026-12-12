@@ -1,2 +1,18 @@
-# Python-and-Algorithm-Practice
-This is My Archive For Learning Process of FlowChart and Algorithm and Python and Many Intresting Program Codes and Many More Examples Code That Help For Beginner Learner in 2027.
+# Python Practice
+
+This repository contains my Python codes, practice programs, and small projects.
+
+## Contents
+
+- Basic Python Programs
+- Python Games
+- Beginner Projects
+- Practice Questions
+
+## Language
+- Python
+
+## Author
+Diwas Khatri
+
+Learning and improving Python skills through practice.
